@@ -4,6 +4,8 @@ Know every morning that your automations ran, and what needs you.
 
 **Try it:** https://tedkelly.dev/projects/daily-digest/
 
+**Want it running in your business?** The [M2 n8n template pack ($29)](https://tedkelly.gumroad.com/l/yqfyev) is the ready-to-run version: every setting in one Config node, alerts by email, a step-by-step setup guide for n8n Cloud or self-hosted, the Google Sheet layout, sample data, a shadow-mode test checklist and 30 days of email help. All four packs are [$149 as a bundle](https://tedkelly.gumroad.com/l/gggkd). The code here stays free under the MIT license.
+
 ![Demo: a run fails, retries with backoff, recovers, then a second failure runs out of retries and alerts a person](docs/demo.gif)
 
 ## The problem
